@@ -84,14 +84,14 @@ export const projects = [
     github: "https://github.com/Arnavvvvvvvvvv/Wreckathon",
     demo: "https://wreckathon-hackathon.vercel.app/"
   },
-  {
-    id: 11,
-    title: "FashionKaJalwa",
-    category: "mini",
-    image: fj,
-    github: "https://github.com/Arnavvvvvvvvvv/FashionKaJalwa",
-    demo: "https://arnavvvvvvvvvv.github.io/FashionKaJalwa/"
-  },
+  // {
+  //   id: 11,
+  //   title: "FashionKaJalwa",
+  //   category: "mini",
+  //   image: fj,
+  //   github: "https://github.com/Arnavvvvvvvvvv/FashionKaJalwa",
+  //   demo: "https://arnavvvvvvvvvv.github.io/FashionKaJalwa/"
+  // },
   {
     id: 3,
     title: "Rolit DiceGame",

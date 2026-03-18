@@ -9,11 +9,12 @@ import ugly from "../assets/ugly.jpg"
 import fj from "../assets/fj.jpg"
 import dice from "../assets/rolit.jpg"
 import movie from "../assets/cineverse.jpg"
+import car from "../assets/car.jpg"
 
 
 export const projects = [
   {
-    id: 1,
+    id: 2,
     title: "Sorting Visualizer",
     category: "main",
     image: sorting,
@@ -21,7 +22,15 @@ export const projects = [
     demo: "https://arnavvvvvvvvvv.github.io/DSA-Visualizer/"
   },
   {
-    id: 2,
+    id: 1,
+    title: "Car Rental",
+    category: "main",
+    image: car,
+    github: "https://github.com/Arnavvvvvvvvvv/CarRental",
+    demo: "https://carental-sigma.vercel.app/"
+  },
+  {
+    id: 13,
     title: "Movie Booking System",
     category: "main",
     image: movie,

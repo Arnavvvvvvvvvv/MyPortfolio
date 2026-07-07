@@ -10,9 +10,18 @@ import fj from "../assets/fj.jpg"
 import dice from "../assets/rolit.jpg"
 import movie from "../assets/cineverse.jpg"
 import car from "../assets/car.jpg"
+import meal from "../assets/meal.jpg"
 
 
 export const projects = [
+  {
+    id: 14,
+    title: "Smart AI Meal Planner",
+    category: "main",
+    image: meal,
+    github: "https://github.com/Arnavvvvvvvvvv/Smart-Meal-Planner",
+    demo: "https://smart-meal-planner-two.vercel.app/"
+  },
   {
     id: 2,
     title: "Sorting Visualizer",

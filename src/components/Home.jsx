@@ -38,9 +38,9 @@ function Home() {
                 <div className='space-y-2'>
                     <h1 className='text-l font-medium'>Available on</h1>
                     <ul className='flex space-x-4'>
-                    <li><a href="https://github.com/Arnavvvvvvvvvv" target='_blank'><FaGithub className='text-2xl cursor-pointer'/></a></li>
-                    <li><a href="https://www.linkedin.com/in/arnav-jain-70486628a/" target='_blank'><FaLinkedin  className='text-2xl cursor-pointer'/></a></li>
-                    <li><a href="https://www.instagram.com/arnav_jain.04/" target='_blank'><FaInstagramSquare className='text-2xl cursor-pointer'/></a></li>
+                    <li><a className="interactive-lift inline-block" href="https://github.com/Arnavvvvvvvvvv" target='_blank' rel="noreferrer"><FaGithub className='text-2xl cursor-pointer'/></a></li>
+                    <li><a className="interactive-lift inline-block" href="https://www.linkedin.com/in/arnav-jain-70486628a/" target='_blank' rel="noreferrer"><FaLinkedin  className='text-2xl cursor-pointer'/></a></li>
+                    <li><a className="interactive-lift inline-block" href="https://www.instagram.com/arnav_jain.04/" target='_blank' rel="noreferrer"><FaInstagramSquare className='text-2xl cursor-pointer'/></a></li>
                     </ul>
                 </div>
                </motion.div>

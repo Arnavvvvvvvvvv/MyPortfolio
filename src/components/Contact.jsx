@@ -98,7 +98,7 @@ const Contact = () => {
             <button
               type="submit"
               disabled={state.submitting}
-              className="bg-red-600 text-white py-2 rounded
+              className="interactive-lift bg-red-600 text-white py-2 rounded
                          hover:bg-red-700 transition disabled:opacity-60"
             >
               {state.submitting ? "Sending..." : "Send"}

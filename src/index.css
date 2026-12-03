@@ -1,8 +1,54 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 
 body{
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   background-color: black;
   color: white;
+  transition: background-color 300ms ease, color 300ms ease;
+}
+
+html:not(.dark) body {
+  background-color: white;
+  color: #111827;
+}
+
+.cursor-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 40;
+  width: 360px;
+  height: 360px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgb(239 68 68 / 12%), rgb(168 85 247 / 7%) 38%, transparent 72%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 250ms ease;
+  will-change: transform;
+}
+
+.interactive-lift {
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.interactive-lift:hover {
+  transform: translateY(-4px) scale(1.015);
+  box-shadow: 0 12px 28px rgb(239 68 68 / 14%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-glow {
+    display: none;
+  }
+
+  .interactive-lift {
+    transition: none;
+  }
+
+  .interactive-lift:hover {
+    transform: none;
+    box-shadow: none;
+  }
 }

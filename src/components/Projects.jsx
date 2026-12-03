@@ -30,7 +30,7 @@ const Projects = () => {
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
               className={`
-                px-6 py-2 rounded-full text-sm md:text-base
+                interactive-lift px-6 py-2 rounded-full text-sm md:text-base
                 transition-all duration-300
                 ${
                   activeTab === tab.id
@@ -49,13 +49,11 @@ const Projects = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
 
         {filteredProjects.map((project) => (
-          <motion.div variants={fadeDown} initial="hidden" whileInView="visible" viewport={{ once: true }} whileHover={{ scale: 1.04 }}>
+          <motion.div key={project.id} variants={fadeDown} initial="hidden" whileInView="visible" viewport={{ once: true }}>
           <div
-  key={project.id}
-  className="rounded-xl overflow-hidden shadow-lg
+  className="interactive-lift rounded-xl overflow-hidden shadow-lg
     bg-white dark:bg-gray-950
-    text-black dark:text-white
-    hover:scale-105 transition duration-300"
+    text-black dark:text-white"
 >
   <img
     src={project.image}
@@ -74,7 +72,7 @@ const Projects = () => {
       href={project.github}
       target="_blank"
       rel="noopener noreferrer"
-      className="px-4 py-2 text-sm rounded-lg border border-gray-300 hover:bg-gray-100 transition"
+      className="interactive-lift px-4 py-2 text-sm rounded-lg border border-gray-300 hover:bg-gray-100 transition"
     >
       GitHub
     </a>
@@ -85,7 +83,7 @@ const Projects = () => {
       href={project.demo}
       target="_blank"
       rel="noopener noreferrer"
-      className="px-4 py-2 text-sm rounded-lg bg-linear-to-r from-purple-500 to-pink-500 text-white hover:opacity-90 transition"
+      className="interactive-lift px-4 py-2 text-sm rounded-lg bg-linear-to-r from-purple-500 to-pink-500 text-white hover:opacity-90 transition"
     >
       Live Demo
     </a>

@@ -3,11 +3,13 @@ import {
   FaHtml5,
   FaCss3Alt,
   FaJs,
+  FaJava,
+  FaPython,
   FaReact,
   FaNodeJs,
   FaGitAlt,
 } from "react-icons/fa"
-import { SiTailwindcss, SiPostgresql, SiExpress, SiCplusplus, SiMysql  } from "react-icons/si"
+import { SiTailwindcss, SiPostgresql, SiExpress, SiCplusplus, SiMysql, SiMongodb, SiSpringboot } from "react-icons/si"
 import { motion } from "framer-motion"
 import { fadeDown } from "../animations"
 
@@ -43,6 +45,14 @@ const Skills = () => {
             <FaJs className="text-7xl text-yellow-500 cursor-pointer hover:opacity-50 hover:scale-120 duration-300" />
             <span className="mt-2 font-medium">JavaScript</span>
           </div>
+          <div className="flex flex-col items-center">
+            <FaJava className="text-7xl text-orange-600 cursor-pointer hover:opacity-50 hover:scale-120 duration-300" />
+            <span className="mt-2 font-medium">Java</span>
+          </div>
+          <div className="flex flex-col items-center">
+            <FaPython className="text-7xl text-blue-500 cursor-pointer hover:opacity-50 hover:scale-120 duration-300" />
+            <span className="mt-2 font-medium">Python</span>
+          </div>
 
         </div>
       </div>
@@ -72,6 +82,11 @@ const Skills = () => {
             <SiExpress className="text-7xl text-gray-700 cursor-pointer hover:opacity-50 hover:scale-120 duration-300" />
             <span className="mt-2 font-medium">Express.js</span>
           </div>
+
+          <div className="flex flex-col items-center">
+            <SiSpringboot className="text-7xl text-green-600 cursor-pointer hover:opacity-50 hover:scale-120 duration-300" />
+            <span className="mt-2 font-medium">Spring Boot</span>
+          </div>
         </div>
       </div>
 
@@ -89,6 +104,11 @@ const Skills = () => {
           <div className="flex flex-col items-center">
             <SiPostgresql className="text-7xl text-indigo-600 cursor-pointer hover:opacity-50 hover:scale-120 duration-300" />
             <span className="mt-2 font-medium">PostgreSQL</span>
+          </div>
+
+          <div className="flex flex-col items-center">
+            <SiMongodb className="text-7xl text-green-700 cursor-pointer hover:opacity-50 hover:scale-120 duration-300" />
+            <span className="mt-2 font-medium">MongoDB</span>
           </div>
         </div>
       </div>
